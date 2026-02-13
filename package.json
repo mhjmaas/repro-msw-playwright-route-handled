@@ -1,0 +1,20 @@
+{
+    "name": "repro-msw-playwright-route-handled",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Minimal reproduction for @msw/playwright 'Route is already handled!' error (https://github.com/mswjs/playwright/issues/35)",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "test": "npx playwright test",
+        "test:headed": "npx playwright test --headed"
+    },
+    "devDependencies": {
+        "@msw/playwright": "^0.6.2",
+        "@playwright/test": "^1.55.0",
+        "msw": "^2.12.9",
+        "vite": "^6.3.0"
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MSW/Playwright Route Handled Repro</title>
+    <style>
+      body { font-family: sans-serif; margin: 2rem; }
+      .toolbar { display: flex; gap: 1rem; align-items: center; padding: 1rem; background: #f0f0f0; border-radius: 4px; }
+      .page { margin-top: 1rem; padding: 1rem; border: 1px solid #ccc; border-radius: 4px; }
+      button { padding: 0.5rem 1rem; cursor: pointer; }
+      input { padding: 0.5rem; }
+      #loading { color: #888; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="toolbar">
+        <input type="text" data-testid="search" placeholder="Search..." />
+        <button data-testid="search-button">Search</button>
+        <button data-testid="new-task-button">New Task</button>
+      </div>
+      <div class="page">
+        <div id="loading">Loading...</div>
+        <div id="content" style="display:none"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
